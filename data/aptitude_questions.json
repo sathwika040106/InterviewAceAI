@@ -1,0 +1,41 @@
+[
+    {
+        "category":"Quantitative",
+        "question":"25 × 16 = ?",
+        "options":["300","400","350","450"],
+        "answer":"400",
+        "explanation":"25 × 16 = 400"
+    },
+
+    {
+        "category":"Quantitative",
+        "question":"12% of 250 = ?",
+        "options":["25","30","35","40"],
+        "answer":"30",
+        "explanation":"250 × 12 /100 = 30"
+    },
+
+    {
+        "category":"Logical",
+        "question":"Find the next number: 2,4,8,16,?",
+        "options":["18","24","32","36"],
+        "answer":"32",
+        "explanation":"Each number doubles."
+    },
+
+    {
+        "category":"Reasoning",
+        "question":"A is taller than B. B is taller than C. Who is tallest?",
+        "options":["A","B","C","Cannot say"],
+        "answer":"A",
+        "explanation":"A > B > C"
+    },
+
+    {
+        "category":"Verbal",
+        "question":"Choose the correct spelling.",
+        "options":["Recieve","Receive","Receeve","Receve"],
+        "answer":"Receive",
+        "explanation":"Correct spelling is Receive."
+    }
+]
